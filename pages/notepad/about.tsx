@@ -1,0 +1,44 @@
+import Head from 'next/head';
+import Icons from '../../components/modules/Icons/Icons';
+import Notepad from '../../components/windows/Notepad/Notepad';
+function About() {
+	const textContent = () => {
+		return `Hello, my name is Anuj! 👋\n\nI am a 19-year-old AIML Science student from India, Palghar. I am interested on all kinds of tech related topics such as web development!\n\nBtw this website is built with Next.js and React and is recreation of my windows desktop\n\nI am currently studying in SJCEM which is a engineering college based in palghar.\n\nMy GitHub link is\n\nLinkedIn - www.linkedin.com/in/anuj-golhar-775101387\n\nMy GitHub - https://github.com/anujgolhar3-commits\n\nMy Email - anujgolhar3@gmail.com
+		`;
+	};
+
+	return (
+		<>
+			<Head>
+				<title>kassq - About me</title>
+				<link
+					rel="canonical"
+					href="https://www.kassq.dev/notepad/about"
+				/>
+
+				{/* Description */}
+				<meta
+					name="description"
+					content="Who am I? I guess you will find out after reading this."
+				/>
+
+				{/* OpenGraph */}
+				<meta property="og:title" content="Kassq - About me" />
+				<meta
+					property="og:url"
+					content="https://www.kassq.dev/notepad/about"
+				/>
+				<meta
+					property="og:description"
+					content="Who am I? I guess you will find out after reading this."
+				/>
+			</Head>
+			<div style={{ height: '100%' }}>
+				<Notepad initialText={textContent()} />
+				<Icons />
+			</div>
+		</>
+	);
+}
+
+export default About;
